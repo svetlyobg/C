@@ -1,1 +1,18 @@
 /.project
+
+# Compiled C binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+a.out
+*.dSYM/
+
+# Editor and OS files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
